@@ -1,1 +1,1 @@
-BOM: 
+BOM: https://github.com/PancakeLegend/ChatterBox/wiki/BOM
